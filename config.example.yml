@@ -1,0 +1,68 @@
+# ════════════════════════════════════════════════════════════════
+#  NEXORA RPC — Configuration Discord Rich Presence
+#  Modifiez ce fichier puis tapez "reload" dans le terminal, ou utilisez
+#  directement les commandes "setup" et "config" (menu interactif).
+# ════════════════════════════════════════════════════════════════
+
+project:
+  name: "NEXORA RPC"        # nom affiché partout (logo, fenêtre, activité Discord)
+  version: "1.0.0"
+
+discord:
+  # ID de l'application (Discord Developer Portal > General Information).
+  # C'est un nombre de 17 à 20 chiffres. PAS un token, PAS un mot de passe.
+  application_id: "YOUR_APPLICATION_ID"
+  auto_connect: true        # se connecter automatiquement au lancement
+  reconnect: true           # se reconnecter si Discord redémarre
+
+presence:
+  # Un texte vide ("") désactive la ligne correspondante.
+  details: "Connect to Nexora"
+  state: "Website & Discord — Coming Soon"
+  show_elapsed_time: true
+  # Reprend le chrono là où il s'était arrêté (sauvegardé dans state.json,
+  # à côté de config.yml). Seul le temps passé connecté à Discord est compté.
+  resume_elapsed_time: true
+
+  images:
+    # Logo de l'activité Discord. Deux possibilités :
+    #   - une clé d'image importée dans Developer Portal > Rich Presence > Art Assets
+    #   - une URL HTTPS directe vers une image (png/jpg/gif/webp)
+    # Vide ("") = pas d'image.
+    large: "nexora_logo"
+    large_text: "NEXORA RPC"
+    small: ""
+    small_text: ""
+
+  # Les boutons n'apparaissent que si enabled: true ET url HTTPS valide.
+  # Note : Discord ne montre jamais vos propres boutons sur votre profil,
+  # seuls les autres utilisateurs les voient.
+  buttons:
+    website:
+      enabled: false
+      label: "Website"
+      url: ""
+
+    discord:
+      enabled: false
+      label: "Discord"
+      url: ""
+
+terminal:
+  title: ""                 # vide = "<nom du projet> TERMINAL"
+  logo_text: ""             # texte du logo ASCII, vide = nom du projet
+  tagline: "Discord Rich Presence"
+  # purple | cyan | magenta | blue | green | sunset | fire | custom
+  color: "purple"
+  # Utilisés uniquement si color: "custom" (codes hexadécimaux, ex. "#ff6600")
+  gradient_from: ""
+  gradient_to: ""
+  ascii_logo: true
+  animations: true
+  show_logs: true
+
+settings:
+  setup_completed: false    # passe à true après l'assistant de premier lancement
+  auto_reload_config: true
+  start_minimized: false    # réduit la fenêtre console (conhost uniquement)
+  debug: false

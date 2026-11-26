@@ -1,0 +1,18 @@
+# Dépendances et sorties de compilation
+node_modules
+build/
+dist/
+
+# Fichiers générés à l'utilisation (configuration personnelle, chrono sauvegardé)
+config.yml
+state.json
+
+# Logs et éditeurs
+npm-debug.log*
+*.log
+.vscode/
+.idea/
+
+# Systèmes
+.DS_Store
+Thumbs.db
