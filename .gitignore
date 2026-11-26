@@ -2,6 +2,7 @@
 node_modules
 build/
 dist/
+tests/
 
 # Fichiers générés à l'utilisation (configuration personnelle, chrono sauvegardé)
 config.yml
